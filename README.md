@@ -2,23 +2,77 @@
 
 Computer Science student focused on backend development, Node.js and scalable systems.
 
-Currently working with:
-- Node.js, TypeScript and Java
+I enjoy building APIs, developer tools and real-world backend applications, with interest in infrastructure and distributed systems.
+
+---
+
+### 🧠 About me
+
+- BSc in Computer Science (3rd semester)
+- Backend-focused, but comfortable working fullstack
+- Experience with APIs, authentication systems and VPS deployments
+- Open source library author on npm
+- Participant in the Quantum Computing League (LACQ - PUCRS)
+
+I like understanding how systems work end-to-end: from backend architecture to deployment and infrastructure.
+
+---
+
+### 🛠️ Tech stack
+
+**Backend**
+- Node.js
+- TypeScript
 - NestJS
-- MongoDB & MySQL
-- Docker, Nginx and VPS deployments
-- Open source libraries
+- Express
 
-I enjoy building APIs, backend systems and developer tools.
+**Databases**
+- MongoDB
+- MySQL
 
-### Featured projects
-- discord-message-transcript → npm library used to generate Discord chat transcripts
-- Personal portfolio (NestJS + custom frontend)
-- Backend templates and experiments with infrastructure
+**Infra / DevOps**
+- Docker
+- Nginx
+- VPS deployments
+- Cloudflare
 
-### Interests
-Backend development • Infrastructure • Distributed systems • Quantum computing
+**Other**
+- JWT authentication
+- REST APIs
+- Git & GitHub
 
-### Contact
-- Portfolio: https://midev.com.br
-- LinkedIn: https://www.linkedin.com/in/henrique-mairesse/
+Currently also improving my Java skills.
+
+---
+
+### 🚀 Featured projects
+
+**discord-message-transcript**  
+Library for generating Discord chat transcripts with visual rendering similar to the original interface.  
+- Node.js + TypeScript  
+- Used by other developers  
+- Published on npm  
+
+**Personal portfolio (MiDev)**  
+Backend built with NestJS and custom frontend implementation.  
+Focus on authentication, structure and deployment.
+
+More backend-focused and infrastructure projects coming soon.
+
+---
+
+### 🔬 Interests
+
+- Backend development
+- Infrastructure & deployment
+- Developer tooling
+- Distributed systems
+- Quantum computing (academic interest)
+
+---
+
+### 📫 Contact
+
+Portfolio: https://midev.com.br  
+GitHub: https://github.com/HenriqueMairesse  
+LinkedIn: https://www.linkedin.com/in/henrique-mairesse/
