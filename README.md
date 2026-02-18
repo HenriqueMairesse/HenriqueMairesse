@@ -1,16 +1,24 @@
-## Hi there 👋
+## Henrique Mairesse
 
-<!--
-**HenriqueMairesse/HenriqueMairesse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student focused on backend development, Node.js and scalable systems.
 
-Here are some ideas to get you started:
+Currently working with:
+- Node.js, TypeScript and Java
+- NestJS
+- MongoDB & MySQL
+- Docker, Nginx and VPS deployments
+- Open source libraries
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building APIs, backend systems and developer tools.
+
+### Featured projects
+- discord-message-transcript → npm library used to generate Discord chat transcripts
+- Personal portfolio (NestJS + custom frontend)
+- Backend templates and experiments with infrastructure
+
+### Interests
+Backend development • Infrastructure • Distributed systems • Quantum computing
+
+### Contact
+- Portfolio: https://midev.com.br
+- LinkedIn: https://www.linkedin.com/in/henrique-mairesse/
